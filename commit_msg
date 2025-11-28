@@ -1,0 +1,12 @@
+feat: initial commit of TorAutoInstaller library
+
+This commit initializes the TorAutoInstaller project, a Python library designed to automate the deployment of Tor as a Windows Service using NSSM.
+
+Key features included:
+- Added `TorClient` class for setting up a local SOCKS5 proxy (port 9050).
+- Added `TorServer` class for configuring a Hidden Service v3 (onion) mapped to a local port.
+- Added `TorRemover` class for clean uninstallation of services and files.
+- Implemented automatic Admin privilege escalation and Windows Service management (start/stop/delete).
+- Exposed classes via `__init__.py` for direct package import.
+
+Note: Requires `tor` and `nssm` binaries in the root directory to function.
